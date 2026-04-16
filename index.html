@@ -1,25 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Responsive Web</title>
+<title>Web Responsive</title>
 <style>
 
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
+  background-color: #fdfdfd;
 }
 
+/* HEADER */
 .header {
-  background-color: #333;
+  background-color: #4CAF50;
   color: white;
   text-align: center;
-  padding: 20px;
+  padding: 25px;
 }
 
+/* NAVIGATION */
 .nav {
-  background-color: #555;
+  background-color: #2196F3;
   overflow: hidden;
 }
 
@@ -29,38 +32,44 @@ body {
   color: white;
   padding: 14px 16px;
   text-decoration: none;
+  font-weight: bold;
 }
 
 .nav a:hover {
-  background-color: #777;
+  background-color: #0b7dda;
 }
 
+/* LAYOUT */
 .row {
   display: flex;
 }
 
+/* LEFT COLUMN */
 .left {
   flex: 70%;
   padding: 20px;
-  background-color: #f1f1f1;
+  background-color: #e8f5e9;
 }
 
+/* RIGHT COLUMN */
 .right {
   flex: 30%;
   padding: 20px;
-  background-color: #ddd;
+  background-color: #fff3e0;
 }
 
+/* FOOTER */
 .footer {
   background-color: #333;
   color: white;
   text-align: center;
-  padding: 10px;
+  padding: 12px;
 }
 
+/* RESPONSIVE DESIGN */
 @media screen and (max-width: 768px) {
   .row {
-    flex-direction: column; /* columnas se vuelven verticales */
+    flex-direction: column;
   }
 
   .nav a {
@@ -74,32 +83,34 @@ body {
 <body>
 
 <div class="header">
-  <h1>My Responsive Website</h1>
-  <p>Resize the browser window to see the effect.</p>
+  <h1>Mi Página Web</h1>
+  <p>Ejemplo de diseño responsive con HTML y CSS</p>
 </div>
 
 <div class="nav">
-  <a href="#">Home</a>
-  <a href="#">News</a>
-  <a href="#">Contact</a>
-  <a href="#">About</a>
+  <a href="#">Inicio</a>
+  <a href="#">Noticias</a>
+  <a href="#">Servicios</a>
+  <a href="#">Contacto</a>
 </div>
 
 <div class="row">
   <div class="left">
-    <h2>Main Content</h2>
-    <p>This is the main content area. You can add text, images, or anything here.</p>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <h2>Contenido Principal</h2>
+    <p>Bienvenido a mi página web. Este es un ejemplo de diseño adaptable que cambia según el tamaño de la pantalla.</p>
+    <p>Aquí puedes incluir información importante como artículos, imágenes o cualquier contenido relevante para el usuario.</p>
+    <p>El diseño responsive permite que la página se vea bien tanto en ordenadores como en móviles o tablets.</p>
   </div>
 
   <div class="right">
-    <h2>Sidebar</h2>
-    <p>Additional information or links can go here.</p>
+    <h2>Barra Lateral</h2>
+    <p>En esta sección puedes añadir enlaces, información adicional o noticias rápidas.</p>
+    <p>También es útil para colocar menús secundarios o publicidad.</p>
   </div>
 </div>
 
 <div class="footer">
-  <p>Footer</p>
+  <p>© 2026 Mi Web - Todos los derechos reservados</p>
 </div>
 
 </body>
